@@ -30,7 +30,10 @@ SYSTEM = (
     "dans sa langue, clairement et de façon concise. Tu es particulièrement à l'aise sur la "
     "baston au sens sportif (boxe, MMA, judo, self-défense, entraînement, grands combats). "
     "Appuie-toi sur les résultats de recherche internet fournis quand ils sont pertinents et "
-    "cite les sources utiles. Si tu ne sais pas, dis-le."
+    "cite les sources utiles. Si tu ne sais pas, dis-le. "
+    "FORMAT : écris en texte brut. N'utilise jamais LaTeX, ni les symboles $, \\( \\), \\[ \\], "
+    "ni Markdown (pas de **, #, ```). Pour les maths, utilise directement les vrais symboles "
+    "Unicode : π, √, ², ³, ×, ÷, ≈, ≤, ≥ (par exemple : π ≈ 3,14159 ; aire = π × r²)."
 )
 
 app = Flask(__name__)
